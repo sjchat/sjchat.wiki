@@ -4,6 +4,7 @@ This issue should be referred to in the pull requests related to the issue.
 
 Every issue should have labels of three types: its area(s) (such as area:frontend-android), its current status (initially, status:new unless you immediately start working on it) and its type (such as type:bug).
 
+Every issue must have an owner.
 The one who is assigned to an issue owns it, and is responsible for working on it or assigning it to someone else.
 If assigning an issue to someone else, communicate this to them (by either @mentioning them, sending them an email or pinging them in Slack).
 Issues also serve as documentation for all the work done related on this issue.
