@@ -5,4 +5,6 @@ For design documents, we use [Google Drive](https://drive.google.com/drive/folde
 For more technical documentation, create a `docs` folder in the project folder in the repository.
 
 # Development
-Read the [development workflow](Development-Workflow) to get started.
+Read the [development workflow](Development-Workflow) to get a sense for how we do development.
+
+We use the [Bazel](https://bazel.build/) build system.
