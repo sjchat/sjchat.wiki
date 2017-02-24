@@ -1,1 +1,2 @@
-Welcome to the sjchat wiki!
+# Development
+Read the [development workflow](Development-Workflow) to get started.
